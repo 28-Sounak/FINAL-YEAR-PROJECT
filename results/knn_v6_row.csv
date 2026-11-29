@@ -1,0 +1,2 @@
+model,accuracy,precision_potable,recall_potable,f1_potable
+KNN_v6_mean_standard,0.6234756097560976,0.5306122448979592,0.3046875,0.3870967741935484

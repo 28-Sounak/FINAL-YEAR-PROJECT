@@ -1,0 +1,2 @@
+model,accuracy,precision_potable,recall_potable,f1_potable
+KNN_v3_median_robust,0.614329268292683,0.50920245398773,0.32421875,0.39618138424821003
