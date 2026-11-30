@@ -1,0 +1,2 @@
+model,accuracy,precision_potable,recall_potable,f1_potable
+KNN_v9_sfs_forward,0.6692073170731707,0.6611570247933884,0.3125,0.4244031830238727

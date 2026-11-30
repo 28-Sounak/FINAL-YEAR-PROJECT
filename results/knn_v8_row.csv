@@ -1,0 +1,2 @@
+model,accuracy,precision_potable,recall_potable,f1_potable
+KNN_v8_selectkbest,0.6295731707317073,0.5419354838709678,0.328125,0.40875912408759124

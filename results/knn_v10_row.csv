@@ -1,0 +1,2 @@
+model,accuracy,precision_potable,recall_potable,f1_potable
+KNN_v10_rfe_logreg,0.6326219512195121,0.5517241379310345,0.3125,0.39900249376558605
