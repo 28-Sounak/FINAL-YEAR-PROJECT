@@ -1,0 +1,2 @@
+model,accuracy,precision_potable,recall_potable,f1_potable
+RF_v2_mean,0.6570121951219512,0.624,0.3046875,0.4094488188976378
